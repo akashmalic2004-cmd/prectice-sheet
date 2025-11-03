@@ -1,0 +1,17 @@
+#marksheet
+class Addition:
+
+    def result(self):
+        self.a= int(input("Enter a number: "))
+        self.b = int(input("Enter a number: "))
+        self.c =int(input("Enter a number: "))
+        self.d = int(input("Enter a number: "))
+        self.e = int(input("Enter a number: "))
+    def totalmarks(self):
+        total = self.a + self.b + self.c + self.d+self.e
+        presentage = total/5
+        print("total",total)
+        print("persentage",presentage)
+ob= Addition()
+ob.result()
+ob.totalmarks()
